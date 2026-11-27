@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>找 AI 能力 · AI 能力库</title>
+
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script></head>
+<body id="top"><a class="skip" href="#main">跳到主要内容</a><header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✦</span>AI 能力库</a><nav class="nav" aria-label="站点导航"><a href="./" aria-current="true">找 AI 能力</a><a href="cases/">实战案例</a></nav>
+</div></header><main id="main">
+    <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-layout">
+      <div class="hero-copy"><h1 id="hero-title">找 AI 能力</h1><p class="lead">找到能直接用的 Skill。</p>
+        <form id="task-search" role="search" action="#catalog"><span class="search-icon" aria-hidden="true"></span>
+          <label class="sr-only" for="search-input">按任务搜索 Skill</label><input id="search-input" type="search" name="q" autocomplete="off" placeholder="你想让 AI 帮你做什么？"><button class="search-submit" type="submit">搜索</button>
+        </form>
+        <div class="quick"><span class="quick-label">试试</span><button type="button" data-quick-query="需求访谈">需求访谈</button><button type="button" data-quick-query="需求压力测试">需求压力测试</button></div>
+      </div>
+      <a class="hero-stage" href="skills/requirements-interview/" aria-label="查看需求访谈 Skill">
+    <img class="stage-art" src="assets/conversation-glass.webp" width="1448" height="1086" alt="" fetchpriority="high">
+    <div class="stage-head"><span class="stage-name"><span class="glyph" aria-hidden="true">#</span> 需求访谈</span><span class="stage-arrow" aria-hidden="true">↗</span></div>
+    <div class="stage-flow"><div class="stage-message"><span class="stage-caption">输入节选</span><span>读书会报名，满员了怎么候补？</span></div>
+    <span class="stage-connector" aria-hidden="true">↓</span>
+    <div class="stage-result"><span class="stage-caption">示例输出</span><strong>先问报名范围、每人可报场次和候补补位规则。
+再整理已确认范围、业务规则、验收场景和待确认事项。</strong></div></div>
+  </a>
+    </div></section>
+    <section class="catalog" id="catalog" aria-labelledby="catalog-heading"><div class="wrap">
+      <div class="section-head"><h2 class="section-title" id="catalog-heading" tabindex="-1">能力目录</h2><span class="result-count" role="status" data-result-count>3 项能力</span></div>
+      <div class="filters" role="group" aria-label="按场景筛选"><button type="button" class="filter" data-scene-filter="" aria-pressed="true">全部</button>
+        <button type="button" class="filter" data-scene-filter="需求梳理" aria-pressed="false">需求梳理</button><button type="button" class="filter" data-scene-filter="会话管理" aria-pressed="false">会话管理</button><button type="button" class="filter" data-scene-filter="原型设计" aria-pressed="false">原型设计</button>
+      </div>
+      <div class="catalog-layout"><div class="skill-list"><a class="card skill-entry interactive-card" href="skills/requirements-interview/" data-skill-entry data-scene="需求梳理" data-keywords="需求访谈 需求压力测试 需求澄清 需求梳理 产品需求 访谈提纲 业务规则 需求确认 验收场景">
+  <div class="entry-top"><span class="glyph" aria-hidden="true">#</span><div><h3>需求访谈</h3><p>分轮追问关键规则，把一句想法整理成可确认的需求。</p></div></div>
+  <div class="entry-foot"><span><b>产出</b><code>访谈纪要、业务规则与验收场景</code></span><span><b>平台</b>Codex</span><span class="text-link">查看 Skill <span aria-hidden="true">›</span></span></div>
+</a><a class="card skill-entry interactive-card" href="skills/conversation-title-generator/" data-skill-entry data-scene="会话管理" data-keywords="自动命名会话 自动命名对话 聊天命名 改标题 改聊天标题 改会话标题 给聊天起个名字 整理对话 对话标题 会话标题 历史对话 Codex">
+  <div class="entry-top"><span class="glyph" aria-hidden="true">#</span><div><h3>会话命名</h3><p>给对话加上带创建日期的标题。</p></div></div>
+  <div class="entry-foot"><span><b>产出</b><code>MMDD｜核心对象+核心任务</code></span><span><b>平台</b>Codex</span><span class="text-link">查看 Skill <span aria-hidden="true">›</span></span></div>
+</a><a class="card skill-entry interactive-card" href="skills/interactive-prototype/" data-skill-entry data-scene="原型设计" data-keywords="交互原型 网站Demo 交互演示 UI原型 流程验证 对比版式 可点的网页">
+  <div class="entry-top"><span class="glyph" aria-hidden="true">#</span><div><h3>交互原型</h3><p>快速做一个可点的 Demo，比较版式或验证业务流程。</p></div></div>
+  <div class="entry-foot"><span><b>产出</b><code>可交互的 HTML 原型</code></span><span><b>平台</b>Codex</span><span class="text-link">查看 Skill <span aria-hidden="true">›</span></span></div>
+</a>
+        <div class="card empty" data-empty-results hidden><p>没找到匹配的能力。</p>
+          <button class="text-link link-button" type="button" data-clear-search>清空筛选</button></div>
+      </div>
+      <a class="card case-feature interactive-card" href="cases/website-conversation-title/"><p class="eyebrow">实战案例</p><strong>把一次网站讨论命名为可检索的会话</strong><span class="text-link">阅读案例 ›</span></a>
+      </div></div></section>
+  </main>
+<footer class="site-footer"><div class="wrap footer-inner"><a href="./">AI 能力库</a><a href="#top">回到顶部 <span aria-hidden="true">↑</span></a></div></footer>
+</body></html>
