@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交互原型 · AI 能力库</title>
+
+<link rel="icon" type="image/png" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/site.css">
+<script defer src="../../assets/site.js"></script></head>
+<body id="top"><a class="skip" href="#main">跳到主要内容</a><header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">✦</span>AI 能力库</a><nav class="nav" aria-label="站点导航"><a href="../../" aria-current="true">找 AI 能力</a><a href="../../cases/">实战案例</a></nav>
+</div></header><main class="wrap reading page-content" id="main">
+    <nav class="breadcrumbs" aria-label="当前位置"><a href="../../">找 AI 能力</a><span aria-hidden="true">›</span><span aria-current="page">交互原型</span></nav>
+
+    <article><header class="skill-head"><div><h1 class="page-title">交互原型</h1><p class="page-lead">快速做一个可点的 Demo，比较版式或验证业务流程。</p><div class="tags"><span class="tag">原型设计</span></div></div>
+
+    </header>
+      <section class="install-card" id="install" aria-labelledby="install-heading">
+    <div class="install-header">
+      <div class="install-title"><span class="install-symbol" aria-hidden="true">↓</span><div><h2 id="install-heading">安装 Skill</h2><p>Codex · 用户级</p></div></div>
+      <div class="install-tabs" role="tablist" aria-label="安装方式">
+        <button type="button" id="install-tab-command" role="tab" aria-selected="true" aria-controls="install-panel-command">命令</button>
+        <button type="button" id="install-tab-assistant" role="tab" aria-selected="false" aria-controls="install-panel-assistant" tabindex="-1">交给 AI</button>
+      </div>
+    </div>
+    <div id="install-panel-command" role="tabpanel" aria-labelledby="install-tab-command" tabindex="0" data-install-panel="command">
+    <div class="install-terminal">
+      <code id="install-copy-command">npx --yes --registry=https://registry.npmjs.org skills@1.9.0 add &quot;https://static-preview.invalid/downloads/interactive-prototype.zip&quot; --skill interactive-prototype -a codex -g --copy -y</code>
+      <button type="button" class="install-copy" data-copy-source="install-copy-command" data-copy-feedback="install-copy-status" aria-label="复制安装命令"><span class="copy-icon" aria-hidden="true"></span>复制</button>
+    </div><p class="install-tip">在终端运行，需 Node.js 22.20+。安装后在新会话调用 $interactive-prototype。</p>
+  </div>
+    <div id="install-panel-assistant" role="tabpanel" aria-labelledby="install-tab-assistant" tabindex="0" data-install-panel="assistant" hidden>
+    <div class="install-terminal prompt-terminal">
+      <p id="install-copy-assistant">安装「交互原型」：https://static-preview.invalid/downloads/interactive-prototype.zip
+检查 SKILL.md，把完整目录放到 ~/.agents/skills/，确认能调用 $interactive-prototype。打不开链接时请让我上传 ZIP。</p>
+      <button type="button" class="install-copy" data-copy-source="install-copy-assistant" data-copy-feedback="install-copy-status" aria-label="复制安装提示词"><span class="copy-icon" aria-hidden="true"></span>复制</button>
+    </div><p class="install-tip">复制到能访问此下载地址的 AI 客户端。</p>
+  </div>
+    <div class="install-footer">
+      <a class="text-link" href="../../downloads/interactive-prototype.zip" download>下载 ZIP <span aria-hidden="true">↓</span></a>
+      <span class="file-meta">24.9 KB</span>
+      <span class="copy-status" id="install-copy-status" role="status"></span>
+    </div>
+  </section>
+      <section class="visual-result" aria-labelledby="example-heading"><h2 id="example-heading">示例输出</h2>
+        <p class="saved-title long-text">一个可直接打开的网页，支持切换三种首页版式。</p>
+        <details class="example-disclosure"><summary>查看输入原文</summary><blockquote class="long-text">为个人 AI Skill 网站做三套首页，用同一个 Skill 和案例比较搜索、阅读与下载的路径。</blockquote></details>
+      </section>
+      <div class="help-stack">
+        <details class="help-panel"><summary>手动安装与进阶配置</summary><div class="help-body long-text">1. 解压 ZIP，把 interactive-prototype 文件夹放进 ~/.agents/skills/。
+2. 在支持 Agent Skills 的客户端调用 $interactive-prototype，说明想验证的问题。
+3. 在浏览器打开包里的 examples/ai-skill-website-demo.html，即可直接体验三版切换。</div><p class="help-body file-note">包内附本网站的三版 HTML Demo。</p></details>
+        <details class="help-panel"><summary>直接使用提示词</summary><div class="help-body"><blockquote class="prompt-box long-text" id="prompt-template">请做一个浏览器可直接打开的交互原型。先明确需要验证的决策，再使用相同内容比较 2–3 种不同版式，或演练完整流程和关键例外。最后告诉我应该怎么试、记录什么结果。</blockquote><div class="actions"><button class="button" type="button" data-copy-source="prompt-template" data-copy-feedback="prompt-copy-status">复制提示词</button><span class="copy-status" id="prompt-copy-status" role="status"></span></div></div></details>
+      </div>
+      <section class="content-section"><h2>实战案例</h2><div><a class="text-link" href="../../cases/website-layout-prototype/">用三套首页原型选出任务目录 <span aria-hidden="true">›</span></a></div></section>
+    </article></main>
+<footer class="site-footer"><div class="wrap footer-inner"><a href="../../">AI 能力库</a><a href="#top">回到顶部 <span aria-hidden="true">↑</span></a></div></footer>
+</body></html>

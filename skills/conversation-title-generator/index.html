@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会话命名 · AI 能力库</title>
+
+<link rel="icon" type="image/png" href="../../assets/favicon.png"><link rel="stylesheet" href="../../assets/site.css">
+<script defer src="../../assets/site.js"></script></head>
+<body id="top"><a class="skip" href="#main">跳到主要内容</a><header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="../../"><span class="brand-mark" aria-hidden="true">✦</span>AI 能力库</a><nav class="nav" aria-label="站点导航"><a href="../../" aria-current="true">找 AI 能力</a><a href="../../cases/">实战案例</a></nav>
+</div></header><main class="wrap reading page-content" id="main">
+    <nav class="breadcrumbs" aria-label="当前位置"><a href="../../">找 AI 能力</a><span aria-hidden="true">›</span><span aria-current="page">会话命名</span></nav>
+
+    <article><header class="skill-head"><div><h1 class="page-title">会话命名</h1><p class="page-lead">给对话加上带创建日期的标题。</p><div class="tags"><span class="tag">会话管理</span></div></div>
+
+    </header>
+      <section class="install-card" id="install" aria-labelledby="install-heading">
+    <div class="install-header">
+      <div class="install-title"><span class="install-symbol" aria-hidden="true">↓</span><div><h2 id="install-heading">安装 Skill</h2><p>Codex · 用户级</p></div></div>
+      <div class="install-tabs" role="tablist" aria-label="安装方式">
+        <button type="button" id="install-tab-command" role="tab" aria-selected="true" aria-controls="install-panel-command">命令</button>
+        <button type="button" id="install-tab-assistant" role="tab" aria-selected="false" aria-controls="install-panel-assistant" tabindex="-1">交给 AI</button>
+      </div>
+    </div>
+    <div id="install-panel-command" role="tabpanel" aria-labelledby="install-tab-command" tabindex="0" data-install-panel="command">
+    <div class="install-terminal">
+      <code id="install-copy-command">npx --yes --registry=https://registry.npmjs.org skills@1.9.0 add &quot;https://static-preview.invalid/downloads/conversation-title-generator.zip&quot; --skill conversation-title-generator -a codex -g --copy -y</code>
+      <button type="button" class="install-copy" data-copy-source="install-copy-command" data-copy-feedback="install-copy-status" aria-label="复制安装命令"><span class="copy-icon" aria-hidden="true"></span>复制</button>
+    </div><p class="install-tip">在终端运行，需 Node.js 22.20+。安装后在新会话调用 $conversation-title-generator。</p>
+  </div>
+    <div id="install-panel-assistant" role="tabpanel" aria-labelledby="install-tab-assistant" tabindex="0" data-install-panel="assistant" hidden>
+    <div class="install-terminal prompt-terminal">
+      <p id="install-copy-assistant">安装「会话命名」：https://static-preview.invalid/downloads/conversation-title-generator.zip
+检查 SKILL.md，把完整目录放到 ~/.agents/skills/，确认能调用 $conversation-title-generator。打不开链接时请让我上传 ZIP。</p>
+      <button type="button" class="install-copy" data-copy-source="install-copy-assistant" data-copy-feedback="install-copy-status" aria-label="复制安装提示词"><span class="copy-icon" aria-hidden="true"></span>复制</button>
+    </div><p class="install-tip">复制到能访问此下载地址的 AI 客户端。</p>
+  </div>
+    <div class="install-footer">
+      <a class="text-link" href="../../downloads/conversation-title-generator.zip" download>下载 ZIP <span aria-hidden="true">↓</span></a>
+      <span class="file-meta">9.9 KB</span>
+      <span class="copy-status" id="install-copy-status" role="status"></span>
+    </div>
+  </section>
+      <section class="visual-result" aria-labelledby="example-heading"><h2 id="example-heading">示例输出</h2>
+        <p class="saved-title long-text">1126｜个人 AI Skill 分享网站规划</p>
+        <details class="example-disclosure"><summary>查看输入原文</summary><blockquote class="long-text">做一个个人网站，支持我在网站上分享各类 Skill 等 AI 能力，用户可下载或导入，先聊聊。</blockquote></details>
+      </section>
+      <div class="help-stack">
+        <details class="help-panel"><summary>手动安装与进阶配置</summary><div class="help-body long-text">1. 解压 ZIP，将 conversation-title-generator 放到 ~/.agents/skills/。Windows 使用 %USERPROFILE%\.agents\skills\。
+2. 新开会话，调用 $conversation-title-generator。
+3. 如需自动评估首条消息，按包内 references/integration-guide.md 说明，把 UserPromptSubmit 合并进执行端的 $CODEX_HOME/hooks.json，再到「设置 → Hooks」审阅并信任。
+4. 在全新会话核对触发和标题，具备改名接口的宿主可以保存并回读。</div><p class="help-body file-note">下载包包含完整命名规则、校验脚本和钩子示例。</p></details>
+        <details class="help-panel"><summary>直接使用提示词</summary><div class="help-body"><blockquote class="prompt-box long-text" id="prompt-template">根据会话创建时间、用户消息和当前标题判断如何命名。将会话创建时间转换为 Asia/Shanghai，取月日作为 MMDD。标题格式为 MMDD｜核心对象+核心任务，使用全角竖线。改名保留原日期。首条消息任务明确时立即给标题，信息不足时在第 3、5 条消息复评，纯寒暄跳过。</blockquote><div class="actions"><button class="button" type="button" data-copy-source="prompt-template" data-copy-feedback="prompt-copy-status">复制提示词</button><span class="copy-status" id="prompt-copy-status" role="status"></span></div></div></details>
+      </div>
+      <section class="content-section"><h2>实战案例</h2><div><a class="text-link" href="../../cases/website-conversation-title/">把一次网站讨论命名为可检索的会话 <span aria-hidden="true">›</span></a></div></section>
+    </article></main>
+<footer class="site-footer"><div class="wrap footer-inner"><a href="../../">AI 能力库</a><a href="#top">回到顶部 <span aria-hidden="true">↑</span></a></div></footer>
+</body></html>
